@@ -1,0 +1,38 @@
+# Simulation waveforms
+*.vcd
+*.fst
+
+# Simulation executables
+addkey_test
+aes256_test
+aes_uart_test
+aesround_test
+controller_test
+keyexp_test
+mixcolumns_test
+rcon_test
+rotword_test
+sbox_test
+shiftrows_test
+subbytes_test
+subword_test
+uart_loopback
+uart_test
+uart_tx_test
+
+# Temporary output
+*.log
+*.tmp
+
+# OpenLane generated files
+asic/aes256_core/runs/
+**/runs/
+
+# Simulation files
+*.vcd
+*.fst
+*.vvp
+
+# Temporary files
+*.log
+*.tmp

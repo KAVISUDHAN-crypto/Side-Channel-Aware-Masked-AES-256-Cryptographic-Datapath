@@ -1,0 +1,22 @@
+{
+    "DESIGN_NAME": "aes256_top",
+    "VERILOG_FILES": [
+        "dir::src/aes256_top.v",
+        "dir::src/aes_controller.v",
+        "dir::src/key_expansion.v",
+        "dir::src/aes_round.v",
+        "dir::src/aes_sbox.v",
+        "dir::src/sub_bytes.v",
+        "dir::src/shift_rows.v",
+        "dir::src/mix_columns.v",
+        "dir::src/add_round_key.v",
+        "dir::src/sub_word.v",
+        "dir::src/rot_word.v",
+        "dir::src/rcon.v"
+    ],
+    "CLOCK_PORT": "clk",
+    "CLOCK_PERIOD": 20,
+    "FP_CORE_UTIL": 30,
+    "PDK": "sky130A",
+    "STD_CELL_LIBRARY": "sky130_fd_sc_hd"
+}
