@@ -1,4 +1,4 @@
-# AES-256 Hardware Accelerator
+# Side-Channel-Aware-Masked-AES-256-Cryptographic-Datapath
 
 ## Overview
 
